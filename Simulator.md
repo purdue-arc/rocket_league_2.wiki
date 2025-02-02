@@ -1,5 +1,7 @@
 The simulation framework that contains the Game, Car and Ball classes
 
+---
+
 ### Game Class
 
 This is the gamestate object that handles simulation of physics and handling of inputs.
