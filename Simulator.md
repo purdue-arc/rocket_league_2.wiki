@@ -1,17 +1,18 @@
 The simulation framework that contains the Game, Car and Ball classes
 
 Features:
-[x] Accurate physics
-[x] Controllable cars
-[x] Goal checking
-[x] Keyboard control
-[x] Visual game
-[x] Steppable runtime
-[ ] Full ROS integration
-[ ] Generate random playable gamestates
-[ ] AI training integration
-[ ] Perception integration
-[ ] Other things we're forgetting
+
+- [x] Accurate physics
+- [x] Controllable cars
+- [x] Goal checking
+- [x] Keyboard control
+- [x] Visual game
+- [x] Steppable runtime
+- [ ] Full ROS integration
+- [ ] Generate random playable gamestates
+- [ ] AI training integration
+- [ ] Perception integration
+- [ ] Other things I'm probably forgetting
 
 ---
 
