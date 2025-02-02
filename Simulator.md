@@ -2,7 +2,11 @@ The simulation framework that contains the Game, Car and Ball classes
 
 ---
 
-### Game Class
+# simulator.py
+
+<br>
+
+## Game Class
 
 This is the gamestate object that handles simulation of physics and handling of inputs.
 
@@ -24,7 +28,7 @@ This is the gamestate object that handles simulation of physics and handling of 
 
 ---
 
-### Car Class
+## Car Class
 
 This is the class used to define each car in the simulator.
 
@@ -42,7 +46,7 @@ This is the class used to define each car in the simulator.
 
 ---
 
-### Ball Class
+## Ball Class
 
 This is the class used to define the soccer ball.
 
@@ -53,3 +57,20 @@ This is the class used to define the soccer ball.
 `getPos()` : Returns current x and y positions as a 2D vector. Individual components can be called using getPos().x and getPos().y
 
 `getVelocity()` : Returns the ball's current velocity as a 2D Vector. Individual components can be called using getPos().x and getPos().y
+
+<br>
+
+---
+
+<br>
+
+# simulatorPoint.py
+
+<br>
+
+## PointGame Class
+
+This is the gamestate object that handles simulation of physics and handling of inputs.
+
+`run` : Main logic function to keep track of gamestate. Steps 0.1 seconds with each SPACE key press.
+
