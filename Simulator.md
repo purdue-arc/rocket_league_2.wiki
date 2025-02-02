@@ -20,7 +20,7 @@ Features:
 
 <br>
 
-## Game Class
+### `Game Class`
 
 This is the gamestate object that handles simulation of physics and handling of inputs.
 
@@ -42,7 +42,7 @@ This is the gamestate object that handles simulation of physics and handling of 
 
 ---
 
-## Car Class
+### `Car Class`
 
 This is the class used to define each car in the simulator.
 
@@ -60,7 +60,7 @@ This is the class used to define each car in the simulator.
 
 ---
 
-## Ball Class
+### `Ball Class`
 
 This is the class used to define the soccer ball.
 
@@ -82,7 +82,7 @@ This is the class used to define the soccer ball.
 
 <br>
 
-## PointGame Class
+### `PointGame Class`
 
 This is the gamestate object that handles simulation of physics and handling of inputs.
 
