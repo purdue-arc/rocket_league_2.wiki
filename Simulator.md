@@ -88,3 +88,7 @@ This is the gamestate object that handles simulation of physics and handling of 
 
 `run` : Main logic function to keep track of gamestate. Steps 0.1 seconds with each SPACE key press.
 
+`runAStep(self, msg: CarAction)` : The callback function for the subscriber.
+
+`randomizePositions(self)` : Sets random positions and velocities for the ball and all cars.
+
