@@ -8,9 +8,9 @@ Features:
 - [x] Keyboard control
 - [x] Visual game
 - [x] Steppable runtime
-- [ ] Full ROS integration
-- [ ] Generate random playable gamestates
-- [ ] AI training integration
+- [x] Full ROS integration
+- [x] Generate random playable gamestates
+- [x] AI training integration
 - [ ] Perception integration
 - [ ] Other things I'm probably forgetting
 
